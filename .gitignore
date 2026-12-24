@@ -1,0 +1,19 @@
+# Virtual environment & packaging
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Local browser session, personal advertiser state, and logs (NEVER commit!)
+.browser-profile/
+state.json
+.state_*.tmp
+logs/
+
+# Local developer/portal metadata
+portal.json
+CLAUDE.md
+.env
+*.pem
+*.key

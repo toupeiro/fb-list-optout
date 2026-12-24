@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fb-list-optout"
+version = "0.1.0"
+description = "Safe, resumable Windows CLI to toggle 'Don't allow' on Facebook advertiser List usage settings."
+requires-python = ">=3.11"
+dependencies = [
+    "playwright>=1.45.0",
+    "rich>=13.7.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.scripts]
+fb-list-optout = "fb_list_optout.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["fb_list_optout*"]
