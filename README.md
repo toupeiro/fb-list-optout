@@ -75,3 +75,7 @@ All tests run locally against mock HTML fixtures and never touch Facebook.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## Support
+
+If you find this tool helpful and would like to contribute toward the time and resources to keep it updated, your support is graciously appreciated: [Support on Venmo](https://venmo.com/code?user_id=3502890031253135808&created=1798187353).
